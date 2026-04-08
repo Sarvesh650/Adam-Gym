@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-8 py-3 bg-primary hover:bg-primary-dark text-white font-bold rounded-full transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-[0_0_20px_-5px_rgba(255,0,0,0.5)];
+  }
+  .btn-outline {
+    @apply px-8 py-3 bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-white font-bold rounded-full transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-[0_0_20px_-10px_rgba(255,0,0,0.3)];
+  }
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.border-glow {
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+
+.bg-blur {
+  backdrop-filter: blur(10px);
+  background-color: rgba(10, 10, 10, 0.8);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff0000;
+  border-radius: 99px;
+}
